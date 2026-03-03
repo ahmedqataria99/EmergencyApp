@@ -1,0 +1,6 @@
+<resources>
+    <string name="app_name">طوارئ</string>
+    <string name="child_care">رعاية طفل</string>
+    <string name="fire_department">مطافي</string>
+    <string name="police">شرطة</string>
+</resources>

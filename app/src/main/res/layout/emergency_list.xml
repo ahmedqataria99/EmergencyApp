@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.cardview.widget.CardView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/parent"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_margin="16dp"
+    app:cardCornerRadius="24dp"
+    app:cardElevation="12dp"
+    app:layout_constraintHeight_min="210dp">
+    <LinearLayout
+        android:gravity="center"
+        android:layout_width="match_parent"
+        android:layout_height="240dp">
+        <ImageView
+            android:src="@drawable/m3_split_button_chevron_avd"
+            android:id="@+id/image"
+            android:layout_margin="16dp"
+            android:layout_width="120dp"
+            android:layout_height="120dp"/>
+        <TextView
+            android:id="@+id/tv"
+            android:textSize="24sp"
+            android:text="emergency"
+            android:textColor="@color/black"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"/>
+    </LinearLayout>
+
+</androidx.cardview.widget.CardView>
